@@ -21,4 +21,4 @@ JOINs, subqueries, CASE, GROUP BY, HAVING, UPDATE, and date and string functions
 3. Run the queries. Run the "no allergies" query before the UPDATE.
 
 ## Data Source
-[Where you got the data, e.g. course assignment from ...]
+[ course assignment from I.T.Vedant Education Pvt Ltd ...]
